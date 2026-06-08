@@ -1,0 +1,12 @@
+{
+  "/Users/ov/Projects/swift/spud/Spud/SpudApp.swift" : {
+    "abi-baseline-json" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/x86_64/Spud.abi.json",
+    "const-values" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/x86_64/Spud-primary.swiftconstvalues",
+    "dependencies" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/x86_64/Spud-primary.d",
+    "diagnostics" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/x86_64/Spud-primary.dia",
+    "objc-header" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/x86_64/Spud-Swift.h",
+    "swiftdoc" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/x86_64/Spud.swiftdoc",
+    "swiftmodule" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/x86_64/Spud.swiftmodule",
+    "swiftsourceinfo" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/x86_64/Spud.swiftsourceinfo"
+  }
+}

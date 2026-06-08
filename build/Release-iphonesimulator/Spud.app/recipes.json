@@ -1,0 +1,406 @@
+[
+  {
+    "id": "11111111-0000-0000-0000-000000000001",
+    "name": "Classic Mashed Potatoes",
+    "summary": "Creamy, buttery mashed potatoes — the ultimate comfort food",
+    "cookMinutes": 30,
+    "method": "mashed",
+    "difficulty": "easy",
+    "tags": ["kid-friendly", "gluten-free"],
+    "servings": 4,
+    "ingredients": [
+      "1 kg Yukon Gold potatoes, peeled and quartered",
+      "100 g unsalted butter",
+      "120 ml warm whole milk",
+      "1 tsp salt",
+      "¼ tsp white pepper"
+    ],
+    "steps": [
+      "Place potatoes in a large pot and cover with cold salted water.",
+      "Bring to a boil, then simmer for 20 minutes until fork-tender.",
+      "Drain thoroughly and return to the pot over low heat for 1 minute to steam dry.",
+      "Mash with a potato masher or ricer.",
+      "Add butter and mix until melted, then stir in warm milk.",
+      "Season with salt and white pepper. Serve immediately."
+    ],
+    "imageName": "mashed-potatoes"
+  },
+  {
+    "id": "11111111-0000-0000-0000-000000000002",
+    "name": "Hasselback Potatoes",
+    "summary": "Fan-sliced roasted potatoes with crispy edges and a tender center",
+    "cookMinutes": 70,
+    "method": "roasted",
+    "difficulty": "medium",
+    "tags": ["gluten-free", "vegan"],
+    "servings": 4,
+    "ingredients": [
+      "8 medium Desiree potatoes",
+      "60 ml olive oil",
+      "3 cloves garlic, thinly sliced",
+      "4 sprigs fresh rosemary",
+      "Salt and black pepper to taste",
+      "Flaky sea salt for finishing"
+    ],
+    "steps": [
+      "Preheat oven to 200°C.",
+      "Place each potato between two chopsticks and make thin parallel cuts every 3 mm, stopping before cutting all the way through.",
+      "Arrange in a baking dish. Brush generously with olive oil and season with salt and pepper.",
+      "Tuck garlic slices and rosemary between the cuts.",
+      "Roast for 60–70 minutes, basting with pan juices halfway through.",
+      "Finish with flaky sea salt and serve hot."
+    ],
+    "imageName": "hasselback"
+  },
+  {
+    "id": "11111111-0000-0000-0000-000000000003",
+    "name": "Potato Gnocchi",
+    "summary": "Pillowy hand-rolled potato dumplings with brown butter and sage",
+    "cookMinutes": 90,
+    "method": "boiled",
+    "difficulty": "hard",
+    "tags": ["kid-friendly"],
+    "servings": 4,
+    "ingredients": [
+      "1 kg floury potatoes (Maris Piper or Russet)",
+      "200 g plain flour, plus extra for dusting",
+      "1 large egg, beaten",
+      "1 tsp salt",
+      "80 g unsalted butter",
+      "12 fresh sage leaves",
+      "Parmesan to serve"
+    ],
+    "steps": [
+      "Boil potatoes whole in their skins until tender, about 25 minutes. Drain and let cool slightly.",
+      "Peel and press through a potato ricer onto a floured surface.",
+      "Make a well, add flour, egg, and salt. Mix gently until a soft dough forms — do not overwork.",
+      "Divide dough into ropes and cut into 2 cm pieces. Roll each over a fork to add ridges.",
+      "Cook gnocchi in a large pot of salted boiling water until they float, about 2 minutes.",
+      "Meanwhile, melt butter in a pan until golden. Add sage and fry until crisp.",
+      "Toss drained gnocchi in the brown butter, top with Parmesan, and serve."
+    ],
+    "imageName": "gnocchi"
+  },
+  {
+    "id": "11111111-0000-0000-0000-000000000004",
+    "name": "Classic Latkes",
+    "summary": "Crispy pan-fried potato pancakes with sour cream and applesauce",
+    "cookMinutes": 40,
+    "method": "fried",
+    "difficulty": "medium",
+    "tags": ["kid-friendly"],
+    "servings": 4,
+    "ingredients": [
+      "600 g Russet potatoes, peeled",
+      "1 medium yellow onion",
+      "2 large eggs, beaten",
+      "3 tbsp plain flour",
+      "1 tsp salt",
+      "¼ tsp black pepper",
+      "Vegetable oil for frying",
+      "Sour cream and applesauce to serve"
+    ],
+    "steps": [
+      "Grate potatoes and onion using the coarse side of a box grater.",
+      "Transfer to a clean kitchen towel and wring out as much liquid as possible.",
+      "Combine potato mixture with eggs, flour, salt, and pepper.",
+      "Heat 1 cm of oil in a heavy skillet over medium-high heat.",
+      "Drop heaped tablespoons of mixture into the pan and press flat.",
+      "Fry for 3–4 minutes per side until deep golden and crisp.",
+      "Drain on paper towels. Serve hot with sour cream and applesauce."
+    ],
+    "imageName": "latkes"
+  },
+  {
+    "id": "11111111-0000-0000-0000-000000000005",
+    "name": "Aloo Gobi",
+    "summary": "Indian spiced potato and cauliflower dry curry",
+    "cookMinutes": 35,
+    "method": "roasted",
+    "difficulty": "easy",
+    "tags": ["vegan", "gluten-free", "spicy"],
+    "servings": 4,
+    "ingredients": [
+      "500 g waxy potatoes, cubed",
+      "1 small cauliflower, cut into florets",
+      "3 tbsp neutral oil",
+      "1 tsp cumin seeds",
+      "1 tsp ground turmeric",
+      "1 tsp ground coriander",
+      "1 tsp garam masala",
+      "½ tsp chilli powder",
+      "2 tomatoes, chopped",
+      "Salt to taste",
+      "Fresh coriander leaves to serve"
+    ],
+    "steps": [
+      "Heat oil in a large pan over medium heat. Add cumin seeds and let them splutter.",
+      "Add potatoes and stir to coat with oil. Cook for 5 minutes.",
+      "Add turmeric, coriander, chilli powder, and salt. Stir well.",
+      "Add cauliflower and tomatoes. Mix thoroughly.",
+      "Cover and cook on low heat for 20 minutes, stirring occasionally, until potatoes are tender.",
+      "Sprinkle with garam masala and fresh coriander. Serve with flatbread or rice."
+    ],
+    "imageName": "aloo-gobi"
+  },
+  {
+    "id": "11111111-0000-0000-0000-000000000006",
+    "name": "Patatas Bravas",
+    "summary": "Crispy Spanish fried potatoes with smoky bravas sauce",
+    "cookMinutes": 45,
+    "method": "fried",
+    "difficulty": "medium",
+    "tags": ["vegan", "gluten-free", "spicy"],
+    "servings": 4,
+    "ingredients": [
+      "800 g waxy potatoes, cut into 3 cm chunks",
+      "Vegetable oil for deep frying",
+      "2 tbsp olive oil",
+      "1 onion, finely chopped",
+      "3 cloves garlic, minced",
+      "400 g canned chopped tomatoes",
+      "2 tsp smoked paprika",
+      "1 tsp hot paprika",
+      "Salt to taste"
+    ],
+    "steps": [
+      "Make the bravas sauce: heat olive oil, soften onion for 8 minutes, add garlic and paprikas, cook 1 minute.",
+      "Add tomatoes and simmer for 15 minutes. Blend until smooth. Season with salt.",
+      "Par-boil potato chunks for 8 minutes. Drain and let steam dry for 5 minutes.",
+      "Heat vegetable oil to 180°C. Deep-fry potatoes in batches for 5–6 minutes until golden and crisp.",
+      "Drain and season immediately with salt.",
+      "Pile into a bowl and spoon over the bravas sauce. Serve hot."
+    ],
+    "imageName": "patatas-bravas"
+  },
+  {
+    "id": "11111111-0000-0000-0000-000000000007",
+    "name": "Potato Leek Soup",
+    "summary": "Silky-smooth vichyssoise-style potato and leek soup",
+    "cookMinutes": 45,
+    "method": "boiled",
+    "difficulty": "easy",
+    "tags": ["gluten-free", "kid-friendly"],
+    "servings": 6,
+    "ingredients": [
+      "600 g floury potatoes, peeled and diced",
+      "4 large leeks, white and light green parts, sliced",
+      "2 tbsp unsalted butter",
+      "1 litre vegetable stock",
+      "200 ml double cream",
+      "Salt and white pepper",
+      "Chives to garnish"
+    ],
+    "steps": [
+      "Melt butter in a large pot over medium heat. Add leeks and cook, stirring often, for 10 minutes until soft.",
+      "Add potatoes and stock. Bring to a boil.",
+      "Reduce heat and simmer for 20 minutes until potatoes are completely tender.",
+      "Blend until completely smooth using a stick blender.",
+      "Stir in cream and season generously with salt and white pepper.",
+      "Serve hot with snipped chives, or chill for vichyssoise."
+    ],
+    "imageName": "potato-leek-soup"
+  },
+  {
+    "id": "11111111-0000-0000-0000-000000000008",
+    "name": "Rösti",
+    "summary": "Swiss crispy potato cake — golden outside, tender within",
+    "cookMinutes": 50,
+    "method": "fried",
+    "difficulty": "medium",
+    "tags": ["gluten-free", "vegan"],
+    "servings": 2,
+    "ingredients": [
+      "600 g waxy potatoes (Charlotte or similar)",
+      "1 tsp salt",
+      "¼ tsp black pepper",
+      "2 tbsp clarified butter or ghee"
+    ],
+    "steps": [
+      "Boil potatoes in their skins for 15 minutes — they should be just underdone. Cool completely (best refrigerated overnight).",
+      "Peel and coarsely grate into a bowl. Season with salt and pepper.",
+      "Heat clarified butter in a 24 cm non-stick pan over medium heat.",
+      "Add potato mixture and press firmly into a flat cake.",
+      "Cook undisturbed for 12 minutes until the base is deep golden.",
+      "Slide onto a plate, then flip back into the pan. Cook for another 10–12 minutes.",
+      "Slide onto a board, cut into wedges, and serve immediately."
+    ],
+    "imageName": "rosti"
+  },
+  {
+    "id": "11111111-0000-0000-0000-000000000009",
+    "name": "Sweet Potato Fries",
+    "summary": "Baked sweet potato fries with sriracha dipping sauce",
+    "cookMinutes": 40,
+    "method": "baked",
+    "difficulty": "easy",
+    "tags": ["vegan", "gluten-free", "spicy"],
+    "servings": 4,
+    "ingredients": [
+      "600 g sweet potatoes, scrubbed",
+      "2 tbsp olive oil",
+      "1 tsp smoked paprika",
+      "½ tsp garlic powder",
+      "½ tsp salt",
+      "3 tbsp mayonnaise",
+      "1 tbsp sriracha"
+    ],
+    "steps": [
+      "Preheat oven to 220°C and line two baking trays with parchment.",
+      "Cut sweet potatoes into 1 cm sticks. Toss with oil, paprika, garlic powder, and salt.",
+      "Spread in a single layer on trays — do not crowd.",
+      "Bake for 25–30 minutes, flipping halfway, until edges are crispy.",
+      "Meanwhile, whisk together mayonnaise and sriracha.",
+      "Serve fries hot with the sriracha dipping sauce."
+    ],
+    "imageName": "sweet-potato-fries"
+  },
+  {
+    "id": "11111111-0000-0000-0000-000000000010",
+    "name": "Gratin Dauphinois",
+    "summary": "French classic: thinly sliced potatoes baked in cream with garlic",
+    "cookMinutes": 100,
+    "method": "baked",
+    "difficulty": "medium",
+    "tags": ["gluten-free", "kid-friendly"],
+    "servings": 6,
+    "ingredients": [
+      "1.2 kg waxy potatoes, peeled",
+      "500 ml double cream",
+      "200 ml whole milk",
+      "2 cloves garlic, crushed",
+      "½ tsp freshly grated nutmeg",
+      "1 tsp salt",
+      "White pepper to taste",
+      "Butter for the dish"
+    ],
+    "steps": [
+      "Preheat oven to 160°C. Butter a large gratin dish generously.",
+      "Combine cream, milk, garlic, nutmeg, salt, and pepper in a saucepan. Heat until just below boiling.",
+      "Slice potatoes 3 mm thin (use a mandoline if available). Do not rinse — the starch helps bind the gratin.",
+      "Layer potatoes in the dish, overlapping slightly. Pour over the warm cream mixture.",
+      "Press down firmly with a spatula and cover tightly with foil.",
+      "Bake for 60 minutes, then remove foil and bake for a further 30 minutes until golden and bubbling.",
+      "Rest for 10 minutes before serving."
+    ],
+    "imageName": "gratin"
+  },
+  {
+    "id": "11111111-0000-0000-0000-000000000011",
+    "name": "Jacket Potato with Beans",
+    "summary": "Perfectly baked jacket potato loaded with smoky baked beans",
+    "cookMinutes": 80,
+    "method": "baked",
+    "difficulty": "easy",
+    "tags": ["vegan", "gluten-free", "kid-friendly"],
+    "servings": 2,
+    "ingredients": [
+      "2 large Russet potatoes",
+      "2 tbsp olive oil",
+      "Coarse sea salt",
+      "400 g canned baked beans",
+      "1 tbsp tomato ketchup",
+      "Few dashes Worcestershire sauce (optional)",
+      "Vegan butter or margarine to serve"
+    ],
+    "steps": [
+      "Preheat oven to 200°C.",
+      "Scrub potatoes, dry well, and prick all over with a fork.",
+      "Rub with olive oil and sprinkle with coarse salt.",
+      "Bake directly on the oven rack for 70–80 minutes until skin is crisp and inside is fluffy.",
+      "Warm baked beans in a saucepan, stir in ketchup and Worcestershire sauce.",
+      "Cut potatoes open in a cross, squeeze sides to fluff, add a knob of butter.",
+      "Top generously with hot beans and serve."
+    ],
+    "imageName": "jacket-potato"
+  },
+  {
+    "id": "11111111-0000-0000-0000-000000000012",
+    "name": "Spanish Tortilla",
+    "summary": "Thick potato and egg omelette — the ultimate Spanish tapa",
+    "cookMinutes": 55,
+    "method": "fried",
+    "difficulty": "hard",
+    "tags": ["gluten-free"],
+    "servings": 6,
+    "ingredients": [
+      "600 g waxy potatoes, peeled and thinly sliced",
+      "1 large onion, thinly sliced",
+      "6 large eggs",
+      "150 ml olive oil",
+      "1 tsp salt"
+    ],
+    "steps": [
+      "Heat oil in a 24 cm non-stick pan over medium-low heat.",
+      "Add potatoes and onion in layers, seasoning each layer with salt.",
+      "Cook gently for 25 minutes, turning occasionally, until potatoes are very tender but not crisp.",
+      "Drain potatoes and onion through a colander, reserving 2 tbsp of the oil.",
+      "Beat eggs in a large bowl. Add potato mixture and stir gently. Leave to rest for 5 minutes.",
+      "Heat reserved oil in the pan. Pour in the potato-egg mixture and cook for 5 minutes until base is set.",
+      "Place a large plate over the pan and flip the tortilla. Slide back to cook the other side for 3 minutes.",
+      "Serve warm or at room temperature, sliced into wedges."
+    ],
+    "imageName": "tortilla"
+  },
+  {
+    "id": "11111111-0000-0000-0000-000000000013",
+    "name": "Vichyssoise",
+    "summary": "Chilled French potato and leek soup — elegant and refreshing",
+    "cookMinutes": 50,
+    "method": "raw",
+    "difficulty": "medium",
+    "tags": ["gluten-free"],
+    "servings": 4,
+    "ingredients": [
+      "500 g floury potatoes, peeled and diced",
+      "3 leeks, white parts only, sliced",
+      "1 tbsp unsalted butter",
+      "750 ml chicken or vegetable stock",
+      "250 ml double cream",
+      "Salt and white pepper",
+      "Fresh chives, finely snipped, to garnish"
+    ],
+    "steps": [
+      "Melt butter in a large pot. Add leeks and sweat gently for 10 minutes until soft — do not brown.",
+      "Add potatoes and stock. Bring to a boil, then simmer for 20 minutes.",
+      "Blend until completely smooth. Pass through a fine-mesh sieve for a silky finish.",
+      "Stir in cream and season generously. The soup should be quite well seasoned — chilling dulls flavour.",
+      "Cover and refrigerate for at least 4 hours or overnight.",
+      "Serve in chilled bowls garnished with a generous tangle of chives."
+    ],
+    "imageName": "vichyssoise"
+  },
+  {
+    "id": "11111111-0000-0000-0000-000000000014",
+    "name": "Bombay Potatoes",
+    "summary": "Dry-spiced Indian potatoes with mustard seeds, turmeric, and chilli",
+    "cookMinutes": 30,
+    "method": "boiled",
+    "difficulty": "easy",
+    "tags": ["vegan", "gluten-free", "spicy"],
+    "servings": 4,
+    "ingredients": [
+      "700 g waxy potatoes, cut into 2 cm chunks",
+      "3 tbsp neutral oil",
+      "1 tsp black mustard seeds",
+      "10 fresh curry leaves",
+      "1 tsp ground turmeric",
+      "1 tsp ground cumin",
+      "1 tsp ground coriander",
+      "1 green chilli, finely sliced",
+      "Juice of ½ lemon",
+      "Salt to taste",
+      "Fresh coriander to serve"
+    ],
+    "steps": [
+      "Par-boil potato chunks in salted water for 8 minutes until just tender. Drain well.",
+      "Heat oil in a wide pan over medium-high heat. Add mustard seeds and cover until they pop.",
+      "Add curry leaves and green chilli — stand back as they splutter.",
+      "Add potatoes and spread in a single layer. Do not stir for 3 minutes to let them crisp.",
+      "Add turmeric, cumin, and coriander. Toss to coat evenly.",
+      "Cook for a further 5 minutes, stirring occasionally, until potatoes are golden.",
+      "Squeeze over lemon juice, scatter fresh coriander, and serve."
+    ],
+    "imageName": "bombay-potatoes"
+  }
+]

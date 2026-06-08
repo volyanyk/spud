@@ -1,0 +1,5 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     '/Users/ov/Projects/swift/spud/build/Release-iphonesimulator/Spud.app/Spud'
+relocations:     []
+...

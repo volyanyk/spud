@@ -1,0 +1,16 @@
+{
+  "source": "/Users/ov/Projects/swift/spud/Spud/Views/RecipeRowView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "%lld min",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 34
+        }
+      }
+    ]
+  },
+  "version": 1
+}

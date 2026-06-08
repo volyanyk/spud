@@ -1,0 +1,40 @@
+{
+  "source": "/Users/ov/Projects/swift/spud/Spud/Views/RecipeListView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Spud",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 46
+        }
+      },
+      {
+        "comment": "",
+        "key": "Search recipes",
+        "location": {
+          "startingColumn": 52,
+          "startingLine": 47
+        }
+      },
+      {
+        "comment": "",
+        "key": "Try adjusting your search or filters.",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 34
+        }
+      },
+      {
+        "comment": "",
+        "key": "No Recipes Found",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 32
+        }
+      }
+    ]
+  },
+  "version": 1
+}

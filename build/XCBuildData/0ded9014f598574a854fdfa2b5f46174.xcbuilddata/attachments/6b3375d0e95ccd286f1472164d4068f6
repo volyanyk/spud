@@ -1,0 +1,51 @@
+{
+  "" : {
+    "const-values" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/Spud-primary.swiftconstvalues",
+    "dependencies" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/Spud-primary.d",
+    "diagnostics" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/Spud-primary.dia",
+    "emit-module-dependencies" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/Spud-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/Spud-primary-emit-module.dia",
+    "pch" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/Spud-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/Spud-primary.swiftdeps"
+  },
+  "/Users/ov/Projects/swift/spud/Spud/ContentView.swift" : {
+    "index-unit-output-path" : "/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/ContentView.o"
+  },
+  "/Users/ov/Projects/swift/spud/Spud/Data/RecipeStore.swift" : {
+    "index-unit-output-path" : "/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/RecipeStore.o",
+    "llvm-bc" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/RecipeStore.bc",
+    "object" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/RecipeStore.o"
+  },
+  "/Users/ov/Projects/swift/spud/Spud/Models/Recipe.swift" : {
+    "index-unit-output-path" : "/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/Recipe.o",
+    "llvm-bc" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/Recipe.bc",
+    "object" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/Recipe.o"
+  },
+  "/Users/ov/Projects/swift/spud/Spud/SpudApp.swift" : {
+    "index-unit-output-path" : "/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/SpudApp.o",
+    "llvm-bc" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/SpudApp.bc",
+    "object" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/SpudApp.o"
+  },
+  "/Users/ov/Projects/swift/spud/Spud/Views/RecipeDetailView.swift" : {
+    "index-unit-output-path" : "/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/RecipeDetailView.o",
+    "llvm-bc" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/RecipeDetailView.bc",
+    "object" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/RecipeDetailView.o"
+  },
+  "/Users/ov/Projects/swift/spud/Spud/Views/RecipeListView.swift" : {
+    "index-unit-output-path" : "/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/RecipeListView.o",
+    "llvm-bc" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/RecipeListView.bc",
+    "object" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/RecipeListView.o"
+  },
+  "/Users/ov/Projects/swift/spud/Spud/Views/RecipeRowView.swift" : {
+    "index-unit-output-path" : "/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/RecipeRowView.o",
+    "llvm-bc" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/RecipeRowView.bc",
+    "object" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/RecipeRowView.o"
+  },
+  "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "index-unit-output-path" : "/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/ov/Projects/swift/spud/build/Spud.build/Release-iphonesimulator/Spud.build/Objects-normal/arm64/GeneratedAssetSymbols.o"
+  }
+}
